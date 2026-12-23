@@ -77,9 +77,7 @@ v1vid-lite       # 纯 CPU 伴随窗口；需要时自动启动 daemon
 3. 等待扫描完成。索引时会读取标签和内嵌封面；同目录封面默认关闭（`strict_covers`）。
 4. 打开「曲库」查看封面墙，或打开「播放」查看播放页与同步歌词。
 
-![v1vid 封面墙占位图](images/wall.png)
-
-> **截图占位** — 请将 `images/wall.png` 替换为你的封面墙截图。
+界面截图见[截图](Screenshots-zh)。
 
 ## 可选：LETECIEL DAC
 

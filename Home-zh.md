@@ -6,9 +6,9 @@
 
 v1vid 扫描本地曲库，读取标签、封面和同目录 LRC 歌词，通过 PipeWire 播放；它更注重完整的桌面体验，而不只是一个简单的歌曲列表。
 
-![v1vid 主界面占位图](images/main-window.png)
+![v1vid 播放页与同步歌词](images/main-window.webp)
 
-> **截图占位** — 请将 `images/main-window.png` 替换为你自己的主界面截图。
+主窗口的「播放」页面；完整界面截图见[截图](Screenshots-zh)。
 
 ## 包含什么
 
@@ -22,6 +22,7 @@ v1vid 扫描本地曲库，读取标签、封面和同目录 LRC 歌词，通过
 - [快速开始](Quick-Start-zh) — 安装、启动、添加音乐目录。
 - [功能一览](Features-zh) — 支持的功能与实验性功能。
 - [使用指南](Usage-zh) — 界面页面、歌词、均衡/空间、主题、CLI 与 lite。
+- [截图](Screenshots-zh) — 主窗口、壁纸模式、均衡、舞台和 lite 的界面展示。
 - [常见问题](FAQ-zh) — 常见问题与数据文件位置。
 - [平台说明](Platform-Notes-zh) — Linux 与 Windows 支持状态。
 

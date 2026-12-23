@@ -77,9 +77,7 @@ The desktop entry runs `v1vid open`. Only one daemon may run per session; a seco
 3. Wait for the scan to finish. Tags and embedded covers are read during indexing; sidecar covers are off by default (`strict_covers`).
 4. Open 曲库 for the cover wall, or 播放 for the now-playing and lyrics page.
 
-![v1vid cover wall placeholder](images/wall.png)
-
-> **Screenshot placeholder** — replace `images/wall.png` with your cover wall screenshot.
+See [Screenshots](Screenshots) for a visual tour of the UI.
 
 ## Optional: LETECIEL DAC
 

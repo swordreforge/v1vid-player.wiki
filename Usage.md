@@ -4,6 +4,8 @@
 
 ## Main window
 
+See [Screenshots](Screenshots) for the player, stage and wallpaper captures.
+
 The top and bottom bars float over the current page and appear when the pointer approaches the matching edge. The top bar contains the wordmark, page tabs, search and library actions; the bottom bar contains progress, transport, loop/crossfade/DSD/EQ/ReplayGain/crossfeed toggles and volume.
 
 Main pages:
@@ -17,10 +19,6 @@ Main pages:
 - **壁纸 (Wallpaper)** — only in wallpaper mode; hides the UI except the toolbar and clears the surface so the desktop wallpaper shows through.
 
 Search is a floating overlay available on every page. Opening an album keeps the active query: matching rows are highlighted and the first match is scrolled into view.
-
-![v1vid player and lyrics placeholder](images/player-lyrics.png)
-
-> **Screenshot placeholder** — replace `images/player-lyrics.png` with your player/lyrics screenshot.
 
 ## Library, queue and playlists
 
@@ -74,19 +72,11 @@ User customization files live in the data directory (`~/.local/share/v1vid/` on 
 - `ui.json` — UI preferences including `watermark`, `view`, `eq_section`, font/text scale, window mode and stage scene.
 - `scenes/` and `shaders/` — lyrics stage scenes and GLSL backgrounds. The stage page includes a scene editor and a shader workbench; `docs/lyrics-stage.md`, `docs/scene-fields.md` and `docs/shader-support.md` describe the schema and supported GLSL subset.
 
-![v1vid lyrics stage placeholder](images/stage.png)
-
-> **Screenshot placeholder** — replace `images/stage.png` with your stage/scene editor screenshot.
-
 The watermark is drawn on 播放, album detail and form pages, but not on the cover wall, the stage or the `壁纸` tab.
 
 ## Wallpaper mode
 
 Set 设置 → 显示模式 to 壁纸层 (or `ui.json.window_mode = "wallpaper"`). On Linux this creates a layer-shell bottom surface with namespace `v1vid` and `exclusive_zone = -1`; on niri it is covered by tiled windows and interactive where visible. On Windows it uses an experimental `WorkerW` host behind desktop icons. See [Platform Notes](Platform-Notes).
-
-![v1vid wallpaper mode placeholder](images/wallpaper.png)
-
-> **Screenshot placeholder** — replace `images/wallpaper.png` with your wallpaper-mode screenshot.
 
 ## CLI
 

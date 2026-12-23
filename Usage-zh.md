@@ -4,6 +4,8 @@
 
 ## 主窗口
 
+播放、歌词舞台和壁纸模式的截图见[截图](Screenshots-zh)。
+
 顶栏和底栏浮在当前页面之上，鼠标靠近对应边缘时出现。顶栏包含 wordmark、页面标签、搜索和曲库操作；底栏包含进度、播放控制、循环/交叉淡化/DSD/EQ/ReplayGain/crossfeed 开关和音量。
 
 主要页面：
@@ -17,10 +19,6 @@
 - **壁纸** — 仅壁纸模式下出现；除工具栏外隐藏界面并清空表面，让桌面壁纸透出。
 
 搜索是每个页面都可用的浮动面板。打开专辑时会保留当前搜索词：匹配行会高亮，并自动滚动到第一条匹配项。
-
-![v1vid 播放与歌词占位图](images/player-lyrics.png)
-
-> **截图占位** — 请将 `images/player-lyrics.png` 替换为你的播放/歌词页面截图。
 
 ## 曲库、队列与歌单
 
@@ -74,19 +72,11 @@ v1vid ctl lyrics background
 - `ui.json` — UI 偏好，包括 `watermark`、`view`、`eq_section`、字体/文字缩放、窗口模式和舞台场景。
 - `scenes/` 与 `shaders/` — 歌词舞台场景和 GLSL 背景。舞台页带场景编辑器和着色器工作台；schema 与支持的 GLSL 子集见 `docs/lyrics-stage.md`、`docs/scene-fields.md`、`docs/shader-support.md`。
 
-![v1vid 歌词舞台占位图](images/stage.png)
-
-> **截图占位** — 请将 `images/stage.png` 替换为你的舞台/场景编辑器截图。
-
 水印会绘制在「播放」、专辑详情和表单页，但不会出现在封面墙、歌词舞台和「壁纸」页。
 
 ## 壁纸模式
 
 在 设置 → 显示模式 选择「壁纸层」（或设置 `ui.json.window_mode = "wallpaper"`）。Linux 下会创建 namespace 为 `v1vid`、`exclusive_zone = -1` 的 layer-shell 底层表面；在 niri 中会被平铺窗口覆盖，只在可见区域响应交互。Windows 下使用实验性的 `WorkerW` 宿主挂在桌面图标后方。详见[平台说明](Platform-Notes-zh)。
-
-![v1vid 壁纸模式占位图](images/wallpaper.png)
-
-> **截图占位** — 请将 `images/wallpaper.png` 替换为你的壁纸模式截图。
 
 ## CLI
 

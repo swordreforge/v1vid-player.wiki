@@ -2,7 +2,7 @@
 
 [English](Features) | [中文](Features-zh)
 
-v1vid is built around a local music library and audio quality. This page is a user-facing overview; exact verified behavior and current limits live in [docs/feature-status.md](https://github.com/swordreforge/v1vid-player/blob/main/docs/feature-status.md).
+v1vid is built around a local music library and audio quality. This page is a user-facing overview; exact verified behavior and current limits live in [docs/feature-status.md](https://github.com/swordreforge/v1vid-player/blob/main/docs/feature-status.md). See [Screenshots](Screenshots) for captures of the main window, wallpaper mode, equalizer, stage and lite.
 
 ## Library and formats
 
@@ -40,10 +40,6 @@ v1vid is built around a local music library and audio quality. This page is a us
   - **static SOFA HRTF** binaural with bundled MIT KEMAR Normal/Large and Meta SS2 A/B profiles, or a custom `.sofa` file
   - named spatial presets and optional binding from EQ presets
 
-![EQ and spatial placeholder](images/eq-spatial.png)
-
-> **Screenshot placeholder** — replace `images/eq-spatial.png` with your equalizer/spatial page screenshot.
-
 ## Lyrics
 
 - Synced sidecar LRC files, with encoding detection (UTF-8, UTF-16, GBK/GB18030 and related encodings).
@@ -72,6 +68,3 @@ A CPU-only companion binary built on `taut` 1.0 for old/low-power machines:
 - No stage renderer, wallpaper layer or desktop lyrics overlay.
 - Starts a missing daemon itself when launched cold.
 
-![v1vid-lite placeholder](images/lite.png)
-
-> **Screenshot placeholder** — replace `images/lite.png` with your `v1vid-lite` screenshot.

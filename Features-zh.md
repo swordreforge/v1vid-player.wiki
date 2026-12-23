@@ -2,7 +2,7 @@
 
 [English](Features) | **中文**
 
-v1vid 围绕本地曲库和音频质量设计。本页是面向用户的概览；完整已验证行为和已知限制请查看 [docs/feature-status.md](https://github.com/swordreforge/v1vid-player/blob/main/docs/feature-status.md)。
+v1vid 围绕本地曲库和音频质量设计。本页是面向用户的概览；完整已验证行为和已知限制请查看 [docs/feature-status.md](https://github.com/swordreforge/v1vid-player/blob/main/docs/feature-status.md)。主窗口、壁纸模式、均衡、舞台和 lite 的实际截图见[截图](Screenshots-zh)。
 
 ## 曲库与格式
 
@@ -40,10 +40,6 @@ v1vid 围绕本地曲库和音频质量设计。本页是面向用户的概览�
   - **静态 SOFA HRTF 双耳**：内置 MIT KEMAR Normal/Large 与 Meta SS2 A/B，也支持自定义 `.sofa`
   - 命名空间预设，并可由 EQ 预设绑定
 
-![均衡与空间占位图](images/eq-spatial.png)
-
-> **截图占位** — 请将 `images/eq-spatial.png` 替换为你的均衡/空间页面截图。
-
 ## 歌词
 
 - 同目录 LRC 同步歌词，支持编码检测（UTF-8、UTF-16、GBK/GB18030 等）。
@@ -72,6 +68,3 @@ v1vid 围绕本地曲库和音频质量设计。本页是面向用户的概览�
 - 不包含歌词舞台、壁纸层和桌面歌词浮层。
 - 冷启动时如果 daemon 未运行，会自己启动它。
 
-![v1vid-lite 占位图](images/lite.png)
-
-> **截图占位** — 请将 `images/lite.png` 替换为你的 `v1vid-lite` 截图。

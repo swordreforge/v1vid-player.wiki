@@ -6,9 +6,9 @@
 
 v1vid scans your own music library, reads tags, covers and sidecar LRC lyrics, plays through PipeWire, and focuses on a rich desktop experience rather than a minimal list view.
 
-![v1vid main window placeholder](images/main-window.png)
+![v1vid player page with synced lyrics](images/main-window.webp)
 
-> **Screenshot placeholder** — replace `images/main-window.png` with your own capture of the main window.
+The main window on the 播放 page; see [Screenshots](Screenshots) for the rest of the UI.
 
 ## What is included
 
@@ -22,6 +22,7 @@ v1vid scans your own music library, reads tags, covers and sidecar LRC lyrics, p
 - [Quick Start](Quick-Start) — install, run and add your music.
 - [Features](Features) — what v1vid supports and what is experimental.
 - [Usage](Usage) — UI pages, lyrics, EQ/spatial, themes, CLI and lite.
+- [Screenshots](Screenshots) — visual tour of the main window, wallpaper mode, equalizer, stage and lite.
 - [FAQ](FAQ) — common problems and data locations.
 - [Platform Notes](Platform-Notes) — Linux and Windows status.
 
